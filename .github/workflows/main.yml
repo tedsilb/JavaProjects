@@ -25,7 +25,7 @@ jobs:
           repository-cache: true 
 
       - name: Run java checkstyle
-        uses: nikitasavinov/checkstyle-action@a6342ca4696cf4f4859d78ba03fc8f3ee9bed294
+        uses: nikitasavinov/checkstyle-action@fa60ab9d9c3f56567138ff05675708956118163b
 
       - run: bazel build ...
       - run: bazel test ...
